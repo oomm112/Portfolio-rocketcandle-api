@@ -65,7 +65,7 @@ Portfolio-rocketcandle-api/
 ## 📝 로그
 
 `winston` + `winston-daily-rotate-file`을 사용하여 일별로 로그 파일이 자동 로테이션됩니다.  
-로그 파일은 `logger/` 디렉토리 설정에 따라 저장됩니다.
+로그 파일은 `logs/` 디렉토리 설정에 따라 저장됩니다.
 
 ---
 
